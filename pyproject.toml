@@ -10,3 +10,8 @@ dependencies = [
     "langchain-core>=1.9.4",
     "langchain-ollama>=1.2.0",
 ]
+
+[tool.uv.workspace]
+members = [
+    "CH-3",
+]
